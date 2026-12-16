@@ -2,7 +2,7 @@
 
 Run infrastructure simply and reliably. Use when setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. Covers environments separated; deploys automated from git with rollback one step; infrastructure described in code or runbooks, never only in one head; backups automated and restore tested. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/devops-basics
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -25,9 +23,9 @@ Boring infrastructure is a compliment. Automate the repeatable, document the res
 2. Deploys automated from git with rollback one step.
 3. Infrastructure described in code or runbooks, never only in one head.
 4. Backups automated and restore tested.
-5. domains and SSL expiry monitored.
+5. Domains and SSL expiry monitored.
 6. Least privilege access.
-7. production changes logged with who and why.
+7. Production changes logged with who and why.
 
 ## Rules
 
@@ -48,7 +46,7 @@ Use devops-basics when setting up servers, environments, deploys, domains, SSL o
 
 **Who:** Anyone doing this work with an AI agent, especially when setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: Environments separated: dev, staging, production with separate secrets and data. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Environments separated: dev, staging, production with separate secrets and data. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -69,23 +67,23 @@ Read it top to bottom. Each box in devops basics must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are setting up servers, environments, deploys, domains, SSL or when ops is manual and fragile. A careful run:
 
-1. Environments separated: dev, staging, production with separate secrets and data.
-2. Deploys automated from git with rollback one step.
-3. Infrastructure described in code or runbooks, never only in one head.
-4. Backups automated and restore tested.
-5. domains and SSL expiry monitored.
-6. Least privilege access.
-7. production changes logged with who and why.
+1. Environments separated: dev, staging, production with separate secrets and data.. Evidence noted before moving on.
+2. Deploys automated from git with rollback one step.. Evidence noted before moving on.
+3. Infrastructure described in code or runbooks, never only in one head.. Evidence noted before moving on.
+4. Backups automated and restore tested.. Evidence noted before moving on.
+5. Domains and SSL expiry monitored.. Evidence noted before moving on.
+6. Least privilege access.. Evidence noted before moving on.
+7. Production changes logged with who and why.. Evidence noted before moving on.
 
-The output is the devops basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the devops-basics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Manual production edits are incidents waiting for a witness.
-- If only one person can deploy, that is the risk.
-- Teach the reflex: automated deploy, tested restore, logged changes.
+- Ignoring this rule: manual production edits are incidents waiting for a witness.
+- Ignoring this rule: if only one person can deploy, that is the risk.
+- Ignoring this rule: teach the reflex: automated deploy, tested restore, logged changes.
 
 ## Finish checklist
 
@@ -93,9 +91,9 @@ The output is the devops basics result plus its evidence trail: checked, changed
 - [ ] Deploys automated from git with rollback o
 - [ ] Infrastructure described in code or runboo
 - [ ] Backups automated and restore tested
-- [ ] domains and SSL expiry monitored
+- [ ] Domains and SSL expiry monitored
 - [ ] Least privilege access
-- [ ] production changes logged with who and why
+- [ ] Production changes logged with who and why
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -104,13 +102,13 @@ The output is the devops basics result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 542 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 541 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for devops basics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -135,9 +133,9 @@ You get at the end: the devops basics work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Manual production edits are incidents waiting for a witness.
-- If only one person can deploy, that is the risk.
-- Teach the reflex: automated deploy, tested restore, logged changes.
+- Rushing past step 1 (environments separated: dev, staging, production with separate secrets and data.) because the output already looks finished.
+- Rushing past step 2 (deploys automated from git with rollback one step.) because the output already looks finished.
+- Rushing past step 3 (infrastructure described in code or runbooks, never only in one head.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -155,10 +153,6 @@ Stop before the damage spreads. For devops-basics, first protect what cannot be 
 
 Pair devops-basics with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
